@@ -3,7 +3,7 @@ Welcome to the Dank Ex Server side rewarding API, v1.
 This API allows you to reward ad placements.
 
 ## API Endpoint
-All calls are made on the standard data ingestion endpoint:
+All calls are made on the standard api endpoint:
 
     https://api-prod.dankex.net
 

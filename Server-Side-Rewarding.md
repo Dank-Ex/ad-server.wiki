@@ -55,4 +55,19 @@ Resend the request with an identical idempotent_key to ensure the user is reward
 
 ## Example Requests
 
-`coming soon`
+```
+HTTP/2 200 
+date: Fri, 31 Jan 2020 17:32:45 GMT
+content-type: text/plain; charset=utf-8
+content-length: 2
+server: nginx/1.14.0 (Ubuntu)
+access-control-allow-origin: *
+access-control-allow-methods: GET,PUT,POST,DELETE,OPTIONS
+access-control-allow-headers: content-type,accept,x-player-session-key
+access-control-max-age: 3600
+cache-control: no-cache, no-store, must-revalidate
+etag: W/"2-nOO9QiTIwXgNtWtBJezz8kv3SLc"
+
+OK
+```
+

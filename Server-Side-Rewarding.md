@@ -56,6 +56,10 @@ Resend the request with an identical idempotent_key to ensure the user is reward
 ## Example Requests
 
 ```
+curl 'https://api-prod.dankex.net/webhook/1/ad_action/testorg?secret_key=xxx&player_id=1&idempotent_key=852fa73d-5d04-4ea5-a334-f93e8753ee9f' -D -
+```
+
+```
 HTTP/2 200 
 date: Fri, 31 Jan 2020 17:32:45 GMT
 content-type: text/plain; charset=utf-8
@@ -70,4 +74,3 @@ etag: W/"2-nOO9QiTIwXgNtWtBJezz8kv3SLc"
 
 OK
 ```
-
